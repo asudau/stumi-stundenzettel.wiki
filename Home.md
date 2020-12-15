@@ -43,6 +43,10 @@ Stundenzettel ausfüllen:
 * Für **Arbeitstage die in der Zukunft liegen** können keine Einträge gemacht werden. Entsprechende Felder/Stundenzettel sind für die Bearbeitung gesperrt
 * Über die Dropdown-Felder **Monat** und **Jahr** kann bei Bedarf zwischen Stundenzetteln
 verschiedener Monate gewechselt werden
+
+
+file:///home/anne/Arbeitsunterlagen/011%20-CIO/Stundenzettel/Screenshots/Studenzettel.png
+
 * Stundenzettel ausdrucken/einreichen:
     * Um den fertigen Stundenzettel auszudrucken und zu unterschreiben geibt es die Aktion: **PDF zum Ausdruck generieren**, welche alle Daten in das vorgesehene PDF Formular einträgt
     * **_Ausblick_**:
