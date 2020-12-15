@@ -60,6 +60,8 @@ verschiedener Monate gewechselt werden
         * Urlaubskonto für das aktuelle Kalenderjahr
         * verantwortliche/n MitarbeiterIn
 
+![](https://user-images.githubusercontent.com/11834384/102198907-3e516a80-3ec3-11eb-9190-cb8ab9913042.png)
+
 ## Für VerwaltungsmitarbeiterInnen
 Sobald die benötigte Plugin Rolle erteilt wurde, können unter Tools → Hilfskraft-Stundenzettelverwaltung die Studentischen/Wissenschaftlichen MitarbeiterInnen der eigenen Einrichtung eingesehen werden (sofern die jeweilige Funktion/Gruppe passend konfiguriert wurde, s.o.).  
   
@@ -76,6 +78,8 @@ _Zeitpunkt für Beginn digitaler Erfassung definieren_
 Verträge mit manuell definiertem Beginn der digitalen Erfassung sind mit einem Info-Icon am Startzeitpunkt markiert. Hier kann der definierte Zeitpunkt der digitalen Erfassung eingesehe werden. Eine Anpassung dieser Daten ist auch später noch möglich, falls erforderlich.  
   
 Übersicht über bestehende Verträge:
+![](https://user-images.githubusercontent.com/11834384/102198966-532dfe00-3ec3-11eb-821c-0bcb6d969dd9.png)
+
 Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Überprüfung):
 
 * Vertragslaufzeit in Monaten
