@@ -44,8 +44,6 @@ Stundenzettel ausfüllen:
 * Über die Dropdown-Felder **Monat** und **Jahr** kann bei Bedarf zwischen Stundenzetteln
 verschiedener Monate gewechselt werden
 
-/home/anne/Arbeitsunterlagen/011 -CIO/Stundenzettel/Screenshots/Studenzettel.png
-
 * Stundenzettel ausdrucken/einreichen:
     * Um den fertigen Stundenzettel auszudrucken und zu unterschreiben geibt es die Aktion: **PDF zum Ausdruck generieren**, welche alle Daten in das vorgesehene PDF Formular einträgt
     * **_Ausblick_**:
