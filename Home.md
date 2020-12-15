@@ -44,73 +44,54 @@ Stundenzettel ausfüllen:
 * Über die Dropdown-Felder Monat und Jahr kann bei Bedarf zwischen Stundenzetteln
 verschiedener Monate gewechselt werden
 * Stundenzettel ausdrucken/einreichen:
-** Um den fertigen Stundenzettel auszudrucken und zu unterschreiben geibt es die Aktion:
-PDF zum Ausdruck generieren, welche alle Daten in das vorgesehene PDF Formular
-einträgt
-** Ausblick:
-> * zukünftig wird es einen parallelen digitalen Abgabeprozess geben der z.B. eine Vorabüberprüfung durch verantwortliche/n MitarbeiterIn und ggf. Verwaltung voraussetzt, bevor ein PDF Ausdruck generiert werden kann.
-*** In diesem Zuge würde die weitere Bearbeitung des Stundenzettels durch den Stumi nach Weitergabe zur Prüfung natürlich gesperrt.
-*** Automatische Benachrichtigungen bei fehlenden Stundenzettel am Monatsanfang etc. können zukünftig ebenfalls vom System verschickt werden.
+ * Um den fertigen Stundenzettel auszudrucken und zu unterschreiben geibt es die Aktion: PDF zum Ausdruck generieren, welche alle Daten in das vorgesehene PDF Formular einträgt
+ * Ausblick:
+  * zukünftig wird es einen parallelen digitalen Abgabeprozess geben der z.B. eine Vorabüberprüfung durch verantwortliche/n MitarbeiterIn und ggf. Verwaltung voraussetzt, bevor ein PDF Ausdruck generiert werden kann.
+  * In diesem Zuge würde die weitere Bearbeitung des Stundenzettels durch den Stumi nach Weitergabe zur Prüfung natürlich gesperrt.
+  * Automatische Benachrichtigungen bei fehlenden Stundenzettel am Monatsanfang etc. können zukünftig ebenfalls vom System verschickt werden.
 * Vertragsdaten und -status einsehen
-** Studentische Mitarbeitende können die Grunddaten ihrer Verträge einsehen aber nicht bearbeiten
-*** Start- und Endzeitpunkt
-*** Monatsstunden
-*** aktuelles Stundenkonto (Überstunden oder Minusstunden)
-*** Urlaubskonto für das aktuelle Kalenderjahr
-*** verantwortliche/n MitarbeiterIn
+ * Studentische Mitarbeitende können die Grunddaten ihrer Verträge einsehen aber nicht bearbeiten
+  * Start- und Endzeitpunkt
+  * Monatsstunden
+  * aktuelles Stundenkonto (Überstunden oder Minusstunden)
+  * Urlaubskonto für das aktuelle Kalenderjahr
+  * verantwortliche/n MitarbeiterIn
 
 ## Für VerwaltungsmitarbeiterInnen
 Sobald die benötigte Plugin Rolle erteilt wurde, können unter Tools → Hilfskraft-
 Stundenzettelverwaltung die Studentischen/Wissenschaftlichen MitarbeiterInnen der eigenen
 Einrichtung eingesehen werden (sofern die jeweilige Funktion/Gruppe passend konfiguriert wurde,
-s.o.).
+s.o.).  
 Für jede/n Mitarbeiter/in müssen nun zunächst Grunddaten eines bestehenden Vertrages eingegeben
-werden:
-•
-•
-• Vertragsbeginn
-• Vertragsende
-Stundenumfang
-(opt.) Verantwortliche/r MitarbeiterIn
-Sollte ein Vertrag bereits länger bestehen und die elektronische Erfassung erst zu einem späteren
-Zeitpunkt beginnen, kann dies zusammen mit bereits genommenem Urlaub und dem aktuellen
-Stundenkonto ebenfalls hinterlegt werden, um eine korrekte Berechnung von Resturlaub und
-Stundenkonto sicherzustellen:
-Zeitpunkt für Beginn digitaler Erfassung definieren
-Verträge mit manuell definiertem Beginn der digitalen Erfassung sind mit einem Info-Icon am
-Startzeitpunkt markiert. Hier kann der definierte Zeitpunkt der digitalen Erfassung eingesehen
-werden. Eine Anpassung dieser Daten ist auch später noch möglich, falls erforderlich.
+werden:  
+
+* Vertragsbeginn
+* Vertragsende
+* Stundenumfang
+* (opt.) Verantwortliche/r MitarbeiterIn
+Sollte ein Vertrag bereits länger bestehen und die elektronische Erfassung erst zu einem späteren Zeitpunkt beginnen, kann dies zusammen mit bereits genommenem Urlaub und dem aktuellen Stundenkonto ebenfalls hinterlegt werden, um eine korrekte Berechnung von Resturlaub und Stundenkonto sicherzustellen:  
+Zeitpunkt für Beginn digitaler Erfassung definieren  
+  
+Verträge mit manuell definiertem Beginn der digitalen Erfassung sind mit einem Info-Icon am Startzeitpunkt markiert. Hier kann der definierte Zeitpunkt der digitalen Erfassung eingesehe werden. Eine Anpassung dieser Daten ist auch später noch möglich, falls erforderlich.
+  
 Übersicht über bestehende Verträge:
 Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Überprüfung):
-•
-•
-•
-•
-Vertragslaufzeit in Monaten
-Tagessatz (wird automatisch für Krankheits- Urlaubstage etc. veranschlagt)
-Stundenkonto (Überstunden und Fehlstunden im Rahmen des jeweiligen Vertrags)
-Urlaub•
-◦ bereits im jeweiligen Kalenderjahr in Anspruch genommen (automatisch aus
-eingereichten Stundenzetteln errechnet)
-◦ Gesamtanspruch im jeweiligen Jahr (errechnet aus Vertragsgrunddaten)
-Resturlaub
+
+* Vertragslaufzeit in Monaten
+* Tagessatz (wird automatisch für Krankheits- Urlaubstage etc. veranschlagt)
+* Stundenkonto (Überstunden und Fehlstunden im Rahmen des jeweiligen Vertrags)
+* Urlaub
+ * bereits im jeweiligen Kalenderjahr in Anspruch genommen (automatisch aus eingereichten Stundenzetteln errechnet)
+ * Gesamtanspruch im jeweiligen Jahr (errechnet aus Vertragsgrunddaten)
+* Resturlaub
+
 Weitere Verträge und Vertragsänderungen:
-• (Ausblick) Studentische MitarbeiterInnen können grundsätzlich mehrere Verträge haben,
-z.B. Folgeverträge, aber auch weitere Verträge bei anderen Einrichtungen. Dies ist im
-Datenmodell bereits vorgesehen aber in der Oberfläche derzeit noch nicht enthalten und
-noch nicht an allen Stellen berücksichtigt (z.B. Berechnugn des Urlaubsanspruches).
-• Änderungen an bestehenden Verträgen können von Personen mit Verweltungsrechten
-jederzeit vorgenommen werden. Urlaubsanspruch und Stundenkonto werden bei
-Änderungen der Laufzeit oder der Monatsstunden jederzeit dynamisch
-angepasst/neuberechnet. In der Praxiswerden solche Änderungen aber voraussichtlich über
+* (Ausblick) Studentische MitarbeiterInnen können grundsätzlich mehrere Verträge haben, z.B. Folgeverträge, aber auch weitere Verträge bei anderen Einrichtungen. Dies ist im Datenmodell bereits vorgesehen aber in der Oberfläche derzeit noch nicht enthalten und noch nicht an allen Stellen berücksichtigt (z.B. Berechnugn des Urlaubsanspruches).
+* Änderungen an bestehenden Verträgen können von Personen mit Verweltungsrechten jederzeit vorgenommen werden. Urlaubsanspruch und Stundenkonto werden bei Änderungen der Laufzeit oder der Monatsstunden jederzeit dynamisch angepasst/neuberechnet. In der Praxiswerden solche Änderungen aber voraussichtlich über
 Änderungs-/Neuverträge abgebildet und bei bestehenden Verträgen dann die Laufzeit
 verkürzt.
+  
 Stundenzettel einsehen:
-• Aus Verwaltungssicht können die Stundenzettel der Studentischen MitarbeiterInnen
+* Aus Verwaltungssicht können die Stundenzettel der Studentischen MitarbeiterInnen
 ebenfalls eingesehen werden.
-• Änderungen können dort aber derzeit durch VerwaltungsmitarbeiterInnen nicht
-vorgenommen werden. Im Rahmen des zukünftigen Prozesses der digitalen
-Einrichung/Freigabe können hier bei Bedarf noch Anpassungen vorgenommen werden bzw.
-Prozesse definiert werden, unter welchen Bedingungen eine Änderung durch
-VerwaltungsmitarbeiterInnen erlaubt ist und in welcher Form diese eventuell dokumentiert
-werden müssen etc.
+* Änderungen können dort aber derzeit durch VerwaltungsmitarbeiterInnen nicht vorgenommen werden. Im Rahmen des zukünftigen Prozesses der digitalen Einrichung/Freigabe können hier bei Bedarf noch Anpassungen vorgenommen werden bzw. Prozesse definiert werden, unter welchen Bedingungen eine Änderung durch VerwaltungsmitarbeiterInnen erlaubt ist und in welcher Form diese eventuell dokumentiert werden müssen etc.
