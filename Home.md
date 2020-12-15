@@ -44,6 +44,8 @@ Stundenzettel ausfüllen:
 * Über die Dropdown-Felder **Monat** und **Jahr** kann bei Bedarf zwischen Stundenzetteln
 verschiedener Monate gewechselt werden
 
+![](https://user-images.githubusercontent.com/11834384/102198719-03e7cd80-3ec3-11eb-916f-117cdcf8123b.png)
+
 * Stundenzettel ausdrucken/einreichen:
     * Um den fertigen Stundenzettel auszudrucken und zu unterschreiben geibt es die Aktion: **PDF zum Ausdruck generieren**, welche alle Daten in das vorgesehene PDF Formular einträgt
     * **_Ausblick_**:
