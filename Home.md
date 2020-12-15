@@ -32,8 +32,7 @@ diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale
 
 * Aufruf des aktuellen Stundenzettels über Tools → Stundenzettel
 * Übersicht über alle eigenen bereits erstellten Stundenzettel (inkl. Monatssumme etc.)
-* Übersicht über Grunddaten des eigenen Vertrags (oder ggf. mehrerer Verträge bei dieser
-* Einrichtung)
+* Übersicht über Grunddaten des eigenen Vertrags (oder ggf. mehrerer Verträge bei dieser Einrichtung)
 
 Stundenzettel ausfüllen:  
 * Bei Eintrag von Beginn und Ende (plus evtl. Pause) für einen bestimmten Tag wird die Tagessumme (Dauer) automatisch berechnet.
@@ -49,7 +48,7 @@ verschiedener Monate gewechselt werden
 PDF zum Ausdruck generieren, welche alle Daten in das vorgesehene PDF Formular
 einträgt
 ** Ausblick:
-*** zukünftig wird es einen parallelen digitalen Abgabeprozess geben der z.B. eine Vorabüberprüfung durch verantwortliche/n MitarbeiterIn und ggf. Verwaltung voraussetzt, bevor ein PDF Ausdruck generiert werden kann.
+> * zukünftig wird es einen parallelen digitalen Abgabeprozess geben der z.B. eine Vorabüberprüfung durch verantwortliche/n MitarbeiterIn und ggf. Verwaltung voraussetzt, bevor ein PDF Ausdruck generiert werden kann.
 *** In diesem Zuge würde die weitere Bearbeitung des Stundenzettels durch den Stumi nach Weitergabe zur Prüfung natürlich gesperrt.
 *** Automatische Benachrichtigungen bei fehlenden Stundenzettel am Monatsanfang etc. können zukünftig ebenfalls vom System verschickt werden.
 * Vertragsdaten und -status einsehen
