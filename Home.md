@@ -45,17 +45,17 @@ Stundenzettel ausfüllen:
 verschiedener Monate gewechselt werden
 * Stundenzettel ausdrucken/einreichen:
     * Um den fertigen Stundenzettel auszudrucken und zu unterschreiben geibt es die Aktion: PDF zum Ausdruck generieren, welche alle Daten in das vorgesehene PDF Formular einträgt
- * Ausblick:
-    * zukünftig wird es einen parallelen digitalen Abgabeprozess geben der z.B. eine Vorabüberprüfung durch verantwortliche/n MitarbeiterIn und ggf. Verwaltung voraussetzt, bevor ein PDF Ausdruck generiert werden kann.
-  * In diesem Zuge würde die weitere Bearbeitung des Stundenzettels durch den Stumi nach Weitergabe zur Prüfung natürlich gesperrt.
-  * Automatische Benachrichtigungen bei fehlenden Stundenzettel am Monatsanfang etc. können zukünftig ebenfalls vom System verschickt werden.
+    * Ausblick:
+        * zukünftig wird es einen parallelen digitalen Abgabeprozess geben der z.B. eine Vorabüberprüfung durch verantwortliche/n MitarbeiterIn und ggf. Verwaltung voraussetzt, bevor ein PDF Ausdruck generiert werden kann.
+        * In diesem Zuge würde die weitere Bearbeitung des Stundenzettels durch den Stumi nach Weitergabe zur Prüfung natürlich gesperrt.
+        * Automatische Benachrichtigungen bei fehlenden Stundenzettel am Monatsanfang etc. können zukünftig ebenfalls vom System verschickt werden.
 * Vertragsdaten und -status einsehen
- * Studentische Mitarbeitende können die Grunddaten ihrer Verträge einsehen aber nicht bearbeiten
-  * Start- und Endzeitpunkt
-  * Monatsstunden
-  * aktuelles Stundenkonto (Überstunden oder Minusstunden)
-  * Urlaubskonto für das aktuelle Kalenderjahr
-  * verantwortliche/n MitarbeiterIn
+    * Studentische Mitarbeitende können die Grunddaten ihrer Verträge einsehen aber nicht bearbeiten
+        * Start- und Endzeitpunkt
+        * Monatsstunden
+        * aktuelles Stundenkonto (Überstunden oder Minusstunden)
+        * Urlaubskonto für das aktuelle Kalenderjahr
+        * verantwortliche/n MitarbeiterIn
 
 ## Für VerwaltungsmitarbeiterInnen
 Sobald die benötigte Plugin Rolle erteilt wurde, können unter Tools → Hilfskraft-
@@ -81,8 +81,8 @@ Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Ü
 * Tagessatz (wird automatisch für Krankheits- Urlaubstage etc. veranschlagt)
 * Stundenkonto (Überstunden und Fehlstunden im Rahmen des jeweiligen Vertrags)
 * Urlaub
- * bereits im jeweiligen Kalenderjahr in Anspruch genommen (automatisch aus eingereichten Stundenzetteln errechnet)
- * Gesamtanspruch im jeweiligen Jahr (errechnet aus Vertragsgrunddaten)
+    * bereits im jeweiligen Kalenderjahr in Anspruch genommen (automatisch aus eingereichten Stundenzetteln errechnet)
+    * Gesamtanspruch im jeweiligen Jahr (errechnet aus Vertragsgrunddaten)
 * Resturlaub
 
 Weitere Verträge und Vertragsänderungen:
