@@ -44,9 +44,9 @@ Stundenzettel ausfüllen:
 * Über die Dropdown-Felder Monat und Jahr kann bei Bedarf zwischen Stundenzetteln
 verschiedener Monate gewechselt werden
 * Stundenzettel ausdrucken/einreichen:
- * Um den fertigen Stundenzettel auszudrucken und zu unterschreiben geibt es die Aktion: PDF zum Ausdruck generieren, welche alle Daten in das vorgesehene PDF Formular einträgt
+    * Um den fertigen Stundenzettel auszudrucken und zu unterschreiben geibt es die Aktion: PDF zum Ausdruck generieren, welche alle Daten in das vorgesehene PDF Formular einträgt
  * Ausblick:
-  * zukünftig wird es einen parallelen digitalen Abgabeprozess geben der z.B. eine Vorabüberprüfung durch verantwortliche/n MitarbeiterIn und ggf. Verwaltung voraussetzt, bevor ein PDF Ausdruck generiert werden kann.
+    * zukünftig wird es einen parallelen digitalen Abgabeprozess geben der z.B. eine Vorabüberprüfung durch verantwortliche/n MitarbeiterIn und ggf. Verwaltung voraussetzt, bevor ein PDF Ausdruck generiert werden kann.
   * In diesem Zuge würde die weitere Bearbeitung des Stundenzettels durch den Stumi nach Weitergabe zur Prüfung natürlich gesperrt.
   * Automatische Benachrichtigungen bei fehlenden Stundenzettel am Monatsanfang etc. können zukünftig ebenfalls vom System verschickt werden.
 * Vertragsdaten und -status einsehen
