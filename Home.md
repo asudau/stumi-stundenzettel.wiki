@@ -98,7 +98,7 @@ Stundenzettel einsehen:
 * Aus Verwaltungssicht können die Stundenzettel der Studentischen MitarbeiterInnen ebenfalls eingesehen werden, sobald diese vom den MiatarbeiterInnen jeweils explizit digital eingereicht wurden
 * Änderungen können dort aber derzeit durch VerwaltungsmitarbeiterInnen nicht vorgenommen werden. Im Rahmen des zukünftigen Prozesses der digitalen Einreichung/Freigabe können hier bei Bedarf noch Anpassungen vorgenommen werden bzw. Prozesse definiert werden, unter welchen Bedingungen eine Änderung durch VerwaltungsmitarbeiterInnen erlaubt ist und in welcher Form diese eventuell dokumentiert werden müssen etc.
 
-In Vertragsübersicht auf einen Namen klicken:
+In Vertragsübersicht auf einen Namen klicken -> Übersicht über Stundenzettel eines Vertrags:
 ![](https://user-images.githubusercontent.com/11834384/105985363-a5a23300-609b-11eb-9308-42a5f4de896a.png)
 
 Status-Icons:
@@ -108,3 +108,6 @@ Status-Icons:
     * Stundenzettel ist in Papierform im Sekretariat eingetroffen
     * Stundenzettel wurde ans Personaldezernet weitergereicht/Vorgang abgeschlossen
 * die Farben signalisieren, ob ein Schritt erfolgt ist (grün) und bereits Fristen überschritten wurden (rot)
+
+
+Übersicht über Stundenzettel nach Monat:
