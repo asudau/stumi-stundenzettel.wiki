@@ -100,3 +100,11 @@ Stundenzettel einsehen:
 
 In Vertragsübersicht auf einen Namen klicken:
 ![](https://user-images.githubusercontent.com/11834384/105985363-a5a23300-609b-11eb-9308-42a5f4de896a.png)
+
+Status-Icons:
+* Für jeden Stundenzettel geben die Statusicons folgendes an:
+    * Stundenzettel wurde digital eingereicht
+    * Stundenzettel wurde vom/von der verantwortlichen MitarbeiterIn geprüft und freigegeben
+    * Stundenzettel ist in Papierform im Sekretariat eingetroffen
+    * Stundenzettel wurde ans Personaldezernet weitergereicht/Vorgang abgeschlossen
+* die Farben signalisieren, ob ein Schritt erfolgt ist (grün) und bereits Fristen überschritten wurden (rot)
