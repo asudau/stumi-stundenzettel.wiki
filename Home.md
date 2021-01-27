@@ -83,7 +83,7 @@ Verträge mit manuell definiertem Beginn der digitalen Erfassung sind mit einem 
 Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Überprüfung):
 
 * Vertragslaufzeit in Monaten
-* Tagessatz (wird automatisch für Krankheits- Urlaubstage etc. veranschlagt)
+* Tagessatz (wird automatisch für Krankheits- und Feiertage an Wochentagen veranschlagt)
 * Stundenkonto (Überstunden und Fehlstunden im Rahmen des jeweiligen Vertrags)
 * Urlaub
     * bereits im jeweiligen Kalenderjahr in Anspruch genommen (automatisch aus eingereichten Stundenzetteln errechnet)
