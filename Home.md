@@ -92,11 +92,11 @@ Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Ü
   
 Weitere Verträge und Vertragsänderungen:
 * (**Ausblick**) Studentische MitarbeiterInnen können grundsätzlich **mehrere Verträge** haben, z.B. Folgeverträge, aber auch weitere Verträge bei anderen Einrichtungen. Dies ist im Datenmodell bereits vorgesehen aber in der Oberfläche derzeit noch nicht enthalten und noch nicht an allen Stellen berücksichtigt (z.B. Berechnugn des Urlaubsanspruches).
-* **Änderungen an bestehenden Verträgen** können von Personen mit Verweltungsrechten jederzeit vorgenommen werden. Urlaubsanspruch und Stundenkonto werden bei Änderungen der Laufzeit oder der Monatsstunden jederzeit dynamisch angepasst/neuberechnet. In der Praxiswerden solche Änderungen aber voraussichtlich über
-Änderungs-/Neuverträge abgebildet und bei bestehenden Verträgen dann die Laufzeit
-verkürzt.  
+* **Änderungen an bestehenden Verträgen** können von Personen mit Verwaltungsrechten jederzeit vorgenommen werden. Urlaubsanspruch und Stundenkonto werden bei Änderungen der Laufzeit oder der Monatsstunden jederzeit dynamisch angepasst/neuberechnet. In der Praxiswerden solche Änderungen aber voraussichtlich über Änderungs-/Neuverträge abgebildet und bei bestehenden Verträgen dann die Laufzeit verkürzt.  
   
 Stundenzettel einsehen:
-* Aus Verwaltungssicht können die Stundenzettel der Studentischen MitarbeiterInnen
-ebenfalls eingesehen werden.
+* Aus Verwaltungssicht können die Stundenzettel der Studentischen MitarbeiterInnen ebenfalls eingesehen werden, sobald diese vom den MiatarbeiterInnen jeweils explizit digital eingereicht wurden
 * Änderungen können dort aber derzeit durch VerwaltungsmitarbeiterInnen nicht vorgenommen werden. Im Rahmen des zukünftigen Prozesses der digitalen Einreichung/Freigabe können hier bei Bedarf noch Anpassungen vorgenommen werden bzw. Prozesse definiert werden, unter welchen Bedingungen eine Änderung durch VerwaltungsmitarbeiterInnen erlaubt ist und in welcher Form diese eventuell dokumentiert werden müssen etc.
+
+In Vertragsübersicht auf einen Namen klicken:
+
