@@ -99,4 +99,4 @@ Stundenzettel einsehen:
 * Änderungen können dort aber derzeit durch VerwaltungsmitarbeiterInnen nicht vorgenommen werden. Im Rahmen des zukünftigen Prozesses der digitalen Einreichung/Freigabe können hier bei Bedarf noch Anpassungen vorgenommen werden bzw. Prozesse definiert werden, unter welchen Bedingungen eine Änderung durch VerwaltungsmitarbeiterInnen erlaubt ist und in welcher Form diese eventuell dokumentiert werden müssen etc.
 
 In Vertragsübersicht auf einen Namen klicken:
-
+![](https://user-images.githubusercontent.com/11834384/105985363-a5a23300-609b-11eb-9308-42a5f4de896a.png)
