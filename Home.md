@@ -37,7 +37,7 @@ diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale
 Stundenzettel ausfüllen:  
 * Bei Eintrag von **Beginn** und **Ende** (plus evtl. **Pause**) für einen bestimmten Tag wird die Tagessumme (**Dauer**) automatisch berechnet.
 * Das Feld **Aufgezeichnet am** wird automatisch auf den aktuellen Tag gesetzt, kann aber im Rahmen der Vorgaben jederzet angepasst werden (_Vorgaben: Arbeitszeit muss innerhalb von 7 Tagen erfasst werden, der zugehörige Datepicker ist entsprechend auf die erlaubte Zeit eingeschränk und manuelle Angaben außerhalb dieses Zeitraums werden als Fehler erkannt und verhindern das Speichern des Dokuments_)
-* Krankheit und Urlaub werden unter **Bemerkung** eingetragen. Die Berechnung der zu berücksichtigenden Arbeitszeit für diesen Tag erfolgt basierend auf den Vertragsgrunddaten automatisch.
+* Krankheit und Urlaub werden unter **Bemerkung** eingetragen. Die Berechnung der zu berücksichtigenden Arbeitszeit für diesen Tag erfolgt basierend auf den Vertragsgrunddaten im Krankheitsfall automatisch. Urlaubsstunden können individuell eingegeben werden.
 * Weiter Kommentare können optional unter **sonstige Bemerkung** eingetragen werden
 * Feiertage (im Screenshot nicht zu sehen) werden vom System ebenfalls automatisch eingetragen (**Bemerkung**) und ggf. mit den jeweiligen Tagesstundensätzen verbucht (außer wenn Sie auf ein Wochenende fallen)
 * Für **Arbeitstage die in der Zukunft liegen** können keine Einträge gemacht werden. Entsprechende Felder/Stundenzettel sind für die Bearbeitung gesperrt
@@ -83,7 +83,7 @@ Verträge mit manuell definiertem Beginn der digitalen Erfassung sind mit einem 
 Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Überprüfung):
 
 * Vertragslaufzeit in Monaten
-* Tagessatz (wird automatisch für Krankheits- und Feiertage an Wochentagen veranschlagt)
+* Tagessatz (wird automatisch für Krankheits- und Feiertage an Werktagen veranschlagt)
 * Stundenkonto (Überstunden und Fehlstunden im Rahmen des jeweiligen Vertrags)
 * Urlaub
     * bereits im jeweiligen Kalenderjahr in Anspruch genommen (automatisch aus eingereichten Stundenzetteln errechnet)
