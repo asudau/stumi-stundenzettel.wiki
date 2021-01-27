@@ -40,7 +40,7 @@ Stundenzettel ausfüllen:
 * Krankheit und Urlaub werden unter **Bemerkung** eingetragen. Die Berechnung der zu berücksichtigenden Arbeitszeit für diesen Tag erfolgt basierend auf den Vertragsgrunddaten im Krankheitsfall automatisch. Urlaubsstunden können individuell eingegeben werden.
 * Weiter Kommentare können optional unter **sonstige Bemerkung** eingetragen werden
 * Feiertage (im Screenshot nicht zu sehen) werden vom System ebenfalls automatisch eingetragen (**Bemerkung**) und ggf. mit den jeweiligen Tagesstundensätzen verbucht (außer wenn Sie auf ein Wochenende fallen)
-* Für **Arbeitstage die in der Zukunft liegen** können keine Einträge gemacht werden. Entsprechende Felder/Stundenzettel sind für die Bearbeitung gesperrt
+* Für **Arbeitstage die in der Zukunft liegen** können keine Einträge gemacht werden. Entsprechende Felder/Stundenzettel sind für die Bearbeitung gesperrt. Eine Ausnahme ist das Eintragen vo Urlaub. Dieser kann über das Feld 'Bemerkung' auch im Voraus eingetragen werden.
 * Über die Dropdown-Felder **Monat** und **Jahr** kann bei Bedarf zwischen Stundenzetteln
 verschiedener Monate gewechselt werden
 
