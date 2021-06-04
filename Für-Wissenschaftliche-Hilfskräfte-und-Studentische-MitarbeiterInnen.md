@@ -2,7 +2,7 @@
 Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf einen eigenen Verwaltungsbereich für Ihre digitalen Stundenzettel.  
 
 * Aufruf des **aktuellen Stundenzettels** in Stud.IP über **Tools → Stundenzettel**
-    * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln
+    * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln verschiedener Monate gewechselt werden
 
 ## Stundenzettel einreichen und ausdrucken  
 * tragen Sie Ihre Arbeitszeiten im Formular ein und speichern Sie diese
