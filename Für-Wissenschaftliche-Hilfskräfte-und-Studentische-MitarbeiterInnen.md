@@ -3,9 +3,9 @@ Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf ein
 * Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
     * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln
 
-* Stundenzettel einreichen und ausdrucken:
+## Stundenzettel einreichen und ausdrucken:
     * Um den fertigen Stundenzettel einzureichen gibt es die Aktion: **Einreichen**
-    * **Erst nach dem digitalen Einreichen** steht die Aktion **PDF zum Ausdruck generieren** zur Verfügung, welche ein PDF zum Ausdruck generiert. Diese muss anschließend unterschrieben und wie gewohnt in Papierform zusätzlich eingereicht werden.
+    * **Erst nach dem digitalen Einreichen** steht die Aktion **PDF zum Ausdruck generieren** zur Verfügung, welche ein PDF zum Ausdruck generiert. Diese muss anschließend unterschrieben und wie gewohnt **in Papierform zusätzlich eingereicht** werden.
 
 Hinweise zum Ausfüllen:  
 Für das Ausfüllen von Stundenzetteln gibt es einige **rechtliche Vorgaben** deren Einhaltung durch das Formular **automatisch sichergestellt** wird. Details dazu finden Sie hier oder in der Handreichung des Personaldezernats [Hinweise zum Ausfüllen eines Arbeitszeitnachweises](https://www.uni-osnabrueck.de/intranet/verwaltung/dezernat-2-personal/downloads-und-rundschreiben/#c234445).
