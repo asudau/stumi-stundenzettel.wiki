@@ -1,9 +1,13 @@
-Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf einen eigenen Verwaltungsbereich für Ihre digitale Stundenzettel.  
+Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf einen eigenen Verwaltungsbereich für Ihre digitalen Stundenzettel.  
 
 * Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
     * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln
 
-Stundenzettel ausfüllen:  
+* Stundenzettel einreichen und ausdrucken:
+    * Um den fertigen Stundenzettel einzureichen gibt es die Aktion: **Einreichen**
+    * **Erst nach dem digitalen Einreichen** steht die Aktion **PDF zum Ausdruck generieren** zur Verfügung, welche ein PDF zum Ausdruck generiert. Diese muss anschließend unterschrieben und wie gewohnt in Papierform zusätzlich eingereicht werden.
+
+Hinweise zum Ausfüllen:  
 Für das Ausfüllen von Stundenzetteln gibt es einige **rechtliche Vorgaben** deren Einhaltung durch das Formular **automatisch sichergestellt** wird. Details dazu finden Sie hier oder in der Handreichung des Personaldezernats [Hinweise zum Ausfüllen eines Arbeitszeitnachweises](https://www.uni-osnabrueck.de/intranet/verwaltung/dezernat-2-personal/downloads-und-rundschreiben/#c234445).
 * Bei Eintrag von **Beginn** und **Ende** (plus evtl. **Pause**) für einen bestimmten Tag wird die Tagessumme (**Dauer**) automatisch berechnet.
     * _bei einer Dauer von mehr als 6 bzw. 9 Stunden werden die rechtliche vorgeschriebenen Mindestpausen automatisch eingefügt, falls nötig._
@@ -17,9 +21,6 @@ Für das Ausfüllen von Stundenzetteln gibt es einige **rechtliche Vorgaben** de
 
 ![](https://user-images.githubusercontent.com/11834384/102198719-03e7cd80-3ec3-11eb-916f-117cdcf8123b.png)
 
-* Stundenzettel einreichen und ausdrucken:
-    * Um den fertigen Stundenzettel einzureichen gibt es die Aktion: **Einreichen**
-    * **Erst nach dem digitalen Einreichen** steht die Aktion **PDF zum Ausdruck generieren** zur Verfügung, welche ein PDF zum Ausdruck generiert. Diese muss anschließend unterschrieben und wie gewohnt in Papierform zusätzlich eingereicht werden.
 
 * Vertragsdaten und -status einsehen
     * Sie können die Grunddaten ihrer Verträge einsehen aber nicht bearbeiten
