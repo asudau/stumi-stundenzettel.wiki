@@ -1,18 +1,20 @@
 Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf einen eigenen Verwaltungsbereich für Ihre digitale Stundenzettel.  
 
 * Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
+    * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln
+verschiedener Monate gewechselt werden
 * Übersicht über alle eigenen bereits erstellten **Stundenzettel** (inkl. Monatssumme etc.)
 * Übersicht über **Grunddaten des eigenen Vertrags** (oder ggf. mehrerer Verträge bei dieser Einrichtung)
 
 Stundenzettel ausfüllen:  
+Für das Ausfüllen von Stundenzetteln gibt es einige rechtliche Vorgaben deren Einhaltung durch das Formular automatisch sichergestellt wird. Details dazu finden Sie hier oder in der Handreichung.
 * Bei Eintrag von **Beginn** und **Ende** (plus evtl. **Pause**) für einen bestimmten Tag wird die Tagessumme (**Dauer**) automatisch berechnet.
 * Das Feld **Aufgezeichnet am** wird automatisch auf den aktuellen Tag gesetzt, kann aber im Rahmen der Vorgaben jederzet angepasst werden (_Vorgaben: Arbeitszeit muss innerhalb von 7 Tagen erfasst werden, der zugehörige Datepicker ist entsprechend auf die erlaubte Zeit eingeschränk und manuelle Angaben außerhalb dieses Zeitraums werden als Fehler erkannt und verhindern das Speichern des Dokuments_)
 * Krankheit und Urlaub werden unter **Bemerkung** eingetragen. Die Berechnung der zu berücksichtigenden Arbeitszeit für diesen Tag erfolgt basierend auf den Vertragsgrunddaten im Krankheitsfall automatisch. Urlaubsstunden können individuell eingegeben werden.
 * Weiter Kommentare können optional unter **sonstige Bemerkung** eingetragen werden
 * Feiertage (im Screenshot nicht zu sehen) werden vom System ebenfalls automatisch eingetragen (**Bemerkung**) und ggf. mit den jeweiligen Tagesstundensätzen verbucht (außer wenn Sie auf ein Wochenende fallen)
 * Für **Arbeitstage die in der Zukunft liegen** können keine Einträge gemacht werden. Entsprechende Felder/Stundenzettel sind für die Bearbeitung gesperrt. Eine Ausnahme ist das Eintragen vo Urlaub. Dieser kann über das Feld 'Bemerkung' auch im Voraus eingetragen werden.
-* Über die Dropdown-Felder **Monat** und **Jahr** kann bei Bedarf zwischen Stundenzetteln
-verschiedener Monate gewechselt werden
+
 
 ![](https://user-images.githubusercontent.com/11834384/102198719-03e7cd80-3ec3-11eb-916f-117cdcf8123b.png)
 
