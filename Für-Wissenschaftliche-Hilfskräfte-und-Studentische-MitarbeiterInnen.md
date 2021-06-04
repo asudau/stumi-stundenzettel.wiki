@@ -1,7 +1,7 @@
 ## Zugriff auf digitale Stundenzettelverwaltung  
 Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf einen eigenen Verwaltungsbereich für Ihre digitalen Stundenzettel.  
 
-* Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
+* Aufruf des **aktuellen Stundenzettels** in Stud.IP über **Tools → Stundenzettel**
     * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln
 
 ## Stundenzettel einreichen und ausdrucken  
