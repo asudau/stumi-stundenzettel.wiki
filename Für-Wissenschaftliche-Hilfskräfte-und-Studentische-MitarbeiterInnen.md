@@ -1,5 +1,4 @@
-Sobald Vertragsdaten für eine/n Wissenschaftliche/Studentische/n MitarbeiterIn hinterlegt wurden, hat
-diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale Stundenzettel.  
+Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf einen eigenen Verwaltungsbereich für Ihre digitale Stundenzettel.  
 
 * Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
 * Übersicht über alle eigenen bereits erstellten **Stundenzettel** (inkl. Monatssumme etc.)
