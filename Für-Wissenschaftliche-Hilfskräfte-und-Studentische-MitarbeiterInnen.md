@@ -7,7 +7,7 @@ verschiedener Monate gewechselt werden
 * Übersicht über **Grunddaten des eigenen Vertrags** (oder ggf. mehrerer Verträge bei dieser Einrichtung)
 
 Stundenzettel ausfüllen:  
-Für das Ausfüllen von Stundenzetteln gibt es einige rechtliche Vorgaben deren Einhaltung durch das Formular automatisch sichergestellt wird. Details dazu finden Sie hier oder in der Handreichung des Personaldezernats [Hinweise zum Ausfüllen eines Arbeitszeitnachweises](https://www.uni-osnabrueck.de/intranet/verwaltung/dezernat-2-personal/downloads-und-rundschreiben/#c234445).
+Für das Ausfüllen von Stundenzetteln gibt es einige **rechtliche Vorgaben** deren Einhaltung durch das Formular **automatisch sichergestellt** wird. Details dazu finden Sie hier oder in der Handreichung des Personaldezernats [Hinweise zum Ausfüllen eines Arbeitszeitnachweises](https://www.uni-osnabrueck.de/intranet/verwaltung/dezernat-2-personal/downloads-und-rundschreiben/#c234445).
 * Bei Eintrag von **Beginn** und **Ende** (plus evtl. **Pause**) für einen bestimmten Tag wird die Tagessumme (**Dauer**) automatisch berechnet.
     * bei einer Dauer von mehr als 6 bzw. 9 Stunden werden die rechtliche vorgeschriebenen Mindestpausen automatisch eingefügt, falls nötig.
 * Das Feld **Aufgezeichnet am** wird automatisch auf den aktuellen Tag gesetzt, kann aber im Rahmen der Vorgaben jederzet angepasst werden (_Vorgaben: Arbeitszeit muss innerhalb von 7 Tagen erfasst werden, der zugehörige Datepicker ist entsprechend auf die erlaubte Zeit eingeschränk und manuelle Angaben außerhalb dieses Zeitraums werden als Fehler erkannt und verhindern das Speichern des Dokuments_)
