@@ -2,9 +2,6 @@ Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf ein
 
 * Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
     * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln
-verschiedener Monate gewechselt werden
-* Übersicht über alle eigenen bereits erstellten **Stundenzettel** (inkl. Monatssumme etc.)
-* Übersicht über **Grunddaten des eigenen Vertrags** (oder ggf. mehrerer Verträge bei dieser Einrichtung)
 
 Stundenzettel ausfüllen:  
 Für das Ausfüllen von Stundenzetteln gibt es einige **rechtliche Vorgaben** deren Einhaltung durch das Formular **automatisch sichergestellt** wird. Details dazu finden Sie hier oder in der Handreichung des Personaldezernats [Hinweise zum Ausfüllen eines Arbeitszeitnachweises](https://www.uni-osnabrueck.de/intranet/verwaltung/dezernat-2-personal/downloads-und-rundschreiben/#c234445).
