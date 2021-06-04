@@ -3,7 +3,7 @@ Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf ein
 * Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
     * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln
 
-## Stundenzettel einreichen und ausdrucken:  
+## Stundenzettel einreichen und ausdrucken  
 
     * Um den fertigen Stundenzettel einzureichen gibt es die Aktion: **Einreichen**
     * **Erst nach dem digitalen Einreichen** steht die Aktion **PDF zum Ausdruck generieren** zur Verfügung, welche ein PDF zum Ausdruck generiert. Diese muss anschließend unterschrieben und wie gewohnt **in Papierform zusätzlich eingereicht** werden.
