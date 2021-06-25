@@ -1,6 +1,8 @@
 ## Zugriff auf digitale Stundenzettelverwaltung  
 Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf einen eigenen Verwaltungsbereich für Ihre digitalen Stundenzettel.  
 
+[Das Wichtigste im Video erklärt](https://video4.virtuos.uni-osnabrueck.de/paella/ui/watch.html?cid=f71db43affef41cc5dd661ea98e1565e&id=3d028b05-ed3b-4b41-ab6e-faf36c5b489c)
+
 * Aufruf des **aktuellen Stundenzettels** in Stud.IP über **Tools → Stundenzettel**
     * Über die Dropdown-Felder **Monat** und **Jahr** kann zwischen Stundenzetteln verschiedener Monate gewechselt werden
 
