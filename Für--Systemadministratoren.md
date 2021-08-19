@@ -2,7 +2,7 @@
 
 ## Um das Plugin für die Nutzung einer Einrichtung zu konfigurieren sind folgende Schritte nötig:
 * In der Rollenverwaltung für Plugins muss mindestens einer Person die Rolle Stundenzettelverwaltung UND in Kombination mit dieser Rolle die gewünschte Einrichtung zugeordnet werden
-* Die genante Person hat nun für diese Einrichtung Administrationsrechte im Plugin:
+* Die genannte Person hat nun für diese Einrichtung Administrationsrechte im Plugin:
   * Pluginoptionen für diese Einrichtung konfiguieren
   * Verträge anlegen und bearbeiten
   * Status aller Hilfskräfte einsehen
