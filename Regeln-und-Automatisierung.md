@@ -1,4 +1,4 @@
-## Regeln:
+## Vorgaben:
 Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln technisch sichergestellt:
 * Arbeitszeit zwischen 6:00 und 23:00 Uhr  
 * keine Arbeit an Wochenenden und Feiertagen
@@ -13,6 +13,7 @@ Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln techn
   * Aufgezeichnet am
   * (Summe wird automatisch befüllt)
 * wird unter Kommentar 'Urlaub' gewählt muss manuell die gewünschte Stundenzahl Urlaub eingetragen werden, die für diesen Urlaubstag angerechnet werden soll
+* das Arbeitsende kann nicht zeitlich vor Arbeitsbeginn liegen
 
 ## Automatische Ausfüllhilfen:
 * Die Arbeitszeit eines Tages (Summe) wird automatisch aus Beginn, Ende und Pause berechnet
