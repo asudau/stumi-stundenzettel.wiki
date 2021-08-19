@@ -7,10 +7,8 @@ Administrations/Verwaltungsrolle:
 * diese kann einer Person **von einem Administrator erteilt** werden und gilt jeweils **nur**
 **für die Einrichtung, der diese Person zugeordnet ist** (Details auf der Seite [Für Systemadministratoren](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr--Systemadministratoren)) 
 
-Studentische/Wissenschaftliche MitarbeiterInnen:
-* Für Einrichtungen kann zukünftig gewählt werden welchen Gruppe(n) die studentischen
-MtarbeiterInnen zugeordnet werden (**Einrichtung → Funktionen/Gruppen**) (derzeit
-nur für virtUOS konfiguriert: _Studentische MitarbeiterInnen_ )
+Studentische/Wissenschaftliche Hilfskräfte:
+* Für Einrichtungen kann gewählt werden, welchen Gruppe(n) die Hilfskräfte zugeordnet werden (**Einrichtung → Funktionen/Gruppen**)
 * Personen, die dieser Funktion in StudIP zugeordnet sind, **erscheinen automatisch in**
 **der Verwaltungsübersicht** für die Stundenzettelverwaltung **der jeweiligen**
 **Einrichtung**
