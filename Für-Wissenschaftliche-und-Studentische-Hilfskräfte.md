@@ -9,7 +9,7 @@ Sobald Ihre Vertragsdaten im System hinterlegt wurden, haben Sie Zugriff auf ein
 ## Stundenzettel einreichen und ausdrucken  
 * tragen Sie Ihre Arbeitszeiten im Formular ein und speichern Sie diese
     * weiterer Hinweise zum Ausfüllen finden Sie bei Bedarf unter 'Hinweise zum Ausfüllen' (s.u.)
-* Um den fertigen Stundenzettel am Monatsende einzureichen gibt es die Aktion: **Einreichen**
+* Um den fertigen Stundenzettel am Monatsende einzureichen gibt es die Aktion: **Einreichen**. Anschließend kann der Stundenzettel nicht mehr bearbeitet werden.
 * **Erst nach dem digitalen Einreichen** steht die Aktion **PDF zum Ausdruck generieren** zur Verfügung, welche ein PDF zum Ausdruck generiert. Diese muss anschließend unterschrieben und wie gewohnt **in Papierform zusätzlich eingereicht** werden.
 
 ## Hinweise zum Ausfüllen  
