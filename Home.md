@@ -2,7 +2,7 @@
 
 ## Nutzerrollen
 
-Das Plugin zur Stundenzettelverwaltung von Studentischen MitarbeiterInnen sieht grundsätzlich
+Das Plugin zur Stundenzettelverwaltung von studentischen und wissenschaftlichen Hilfskräften sieht grundsätzlich
 drei Rollen vor:
 
 Administrations/Verwaltungsrolle:
