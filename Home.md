@@ -31,17 +31,21 @@ im Rahmen des digitalen Abgabeprozesses eines Stundenzettels ihre Freigabe ertei
 Sobald Vertragsdaten für eine/n Wissenschaftliche/Studentische/n MitarbeiterIn hinterlegt wurden, hat
 diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale Stundenzettel.  
 
-* Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
-* Übersicht über alle eigenen bereits erstellten **Stundenzettel** (inkl. Monatssumme etc.)
+* Hilfe beim Ausfüllen
+  * Automatische Summenberechnung
+  * Hilfe beim Einhalten von gesetzlichen Vorgaben (Mindestpausen etc.)
+  * automatische anteilige Anrechnung von Feiertagen
+  * automatische Bestimmung der anzurechnenden Zeiten im Krankheitsfall
+  * falls analoger Prozess ersetzt werden kann, keine Papierausdrucke mehr nötig
 * Übersicht über **Grunddaten des eigenen Vertrags** (oder ggf. mehrerer Verträge bei dieser Einrichtung)
+  * Start- und Endzeitpunkt
+  * Monatsstunden
+  * aktuelles Stundenkonto (Überstunden oder Minusstunden)
+  * Urlaubskonto für das aktuelle Kalenderjahr
+  * verantwortliche/n MitarbeiterIn
 * weitere Details zur Nutzung finden Hilfskräfte auf der Seite [Für wissenschaftliche und studentische Hilfskräfte](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr-Wissenschaftliche-und-Studentische-Hilfskr%C3%A4fte) 
-* Einsicht in Vertragsdaten und -status
-    * Studentische Mitarbeitende können die Grunddaten ihrer Verträge einsehen aber nicht bearbeiten
-        * Start- und Endzeitpunkt
-        * Monatsstunden
-        * aktuelles Stundenkonto (Überstunden oder Minusstunden)
-        * Urlaubskonto für das aktuelle Kalenderjahr
-        * verantwortliche/n MitarbeiterIn
+
+        
 
 
 
