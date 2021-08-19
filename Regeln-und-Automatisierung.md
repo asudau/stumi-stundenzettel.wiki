@@ -1,4 +1,4 @@
-## Vorgaben:
+## Vorgaben
 Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln technisch sichergestellt:
 * Arbeitszeit zwischen 6:00 und 23:00 Uhr  
 * keine Arbeit an Wochenenden und Feiertagen
@@ -6,7 +6,7 @@ Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln techn
 * Höchstarbeitszeit von 10 Stunden pro Tag
 * Aufzeichnungsdatum muss innerhalb von 7 Tagen nach dem aufgezeichneten Tag liegen
 
-## Allgemeine Absicherungen:
+## Allgemeine Absicherungen
 * wenn für einen Tag ein Feld befüllt wird, werden alle übrigen Felder zum Pflichfeld, um fehlende Angaben zu verhindern. Das gilt für:
   * Beginn
   * Ende
@@ -15,7 +15,7 @@ Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln techn
 * wird unter Kommentar 'Urlaub' gewählt muss manuell die gewünschte Stundenzahl Urlaub eingetragen werden, die für diesen Urlaubstag angerechnet werden soll
 * das Arbeitsende kann nicht zeitlich vor Arbeitsbeginn liegen
 
-## Automatische Ausfüllhilfen:
+## Automatische Ausfüllhilfen
 * Die Arbeitszeit eines Tages (Summe) wird automatisch aus Beginn, Ende und Pause berechnet
 * Die Summe der Arbeitszeit eines Monats wird jeweisl beim Speichern eines Stundenzettels automatisch berechnet
 * Feiertage werden automatisch als solche eingetragen und (falls kein Wochenende) die jeweiligen anteiligen Arbeitszeiten abhängig von der Monatsstundenzahl berechnet
