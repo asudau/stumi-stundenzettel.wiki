@@ -11,7 +11,7 @@
     * eingereichte Stundenzettel, Stundenkonto, Urlaubskonto
   * Rundmails an verantwortliche MitarbeiterInnen und/oder Hilfskräfte schreiben
 
-## Zugriff für Supervisoren/verantwortliche Mitarbeiter
+## Zugriff für verantwortliche MitarbeiterInnen/Vorgesetzten
 * damit verantwortliche MitarbeiterInnen Zugriff auf die eingereichten Stundenzettel der ihnen zugeordneten Hilfskräfte haben reicht es, diese **beim Anlegen des jeweiligen Vertrages als verantwortliche Person** anzugeben
 * sobald ein/e Nutzer/in für mindestens eine Hilfskraft als zuständig eingetragen wurde, hat er/sie **automatisch Zugriff** auf den entsprechenden Verwaltungsbereich für diese Person(en) unter Tools.
 
