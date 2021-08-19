@@ -15,6 +15,7 @@ Studentische/Wissenschaftliche Hilfskräfte:
 * Personen mit Verwaltungsrolle können für diese Personen dann **Vertragsdaten**
 **eingeben, um die Stundenzettelerfassung** über StudIP für die jeweilige Person
 **freizuschalten**  
+* Details zur Nutzung finden Hilfskräfte unter 
 
 Verantwortliche MitarbeiterInnen
 * Stundenzettel werden üblicherweise von einer/einem verantwortlichen
