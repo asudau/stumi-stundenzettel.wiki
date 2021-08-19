@@ -5,7 +5,7 @@ drei Rollen vor:
 
 Administrations/Verwaltungsrolle:
 * diese kann einer Person **von einem Administrator erteilt** werden und gilt jeweils **nur**
-**für die Einrichtung, der diese Person zugeordnet ist** (Details auf der Seite [Für Systemadministratoren](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr--Systemadministratoren#plugin-f%C3%BCr-die-nutzung-einer-einrichtung-konfigurieren)) 
+**für die Einrichtung, der diese Person zugeordnet ist** (Details auf der Seite [Für Systemadministratoren](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr--Systemadministratoren)) 
 
 Studentische/Wissenschaftliche MitarbeiterInnen:
 * Für Einrichtungen kann zukünftig gewählt werden welchen Gruppe(n) die studentischen
