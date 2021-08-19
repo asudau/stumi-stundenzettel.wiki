@@ -43,7 +43,7 @@ diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale
         * Urlaubskonto für das aktuelle Kalenderjahr
         * verantwortliche/n MitarbeiterIn
 
-![](https://user-images.githubusercontent.com/11834384/102198907-3e516a80-3ec3-11eb-9190-cb8ab9913042.png)
+
 
 ## Für VerwaltungsmitarbeiterInnen
 
