@@ -1,4 +1,5 @@
-## Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln technisch sichergestellt:
+## Regeln:
+Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln technisch sichergestellt:
 * Arbeitszeit zwischen 6:00 und 23:00 Uhr  
 * keine Arbeit an Wochenenden und Feiertagen
 * Mindestpausen bei mehr als 6 Stunden (30 Minuten) oder 9 Stunden (45 Minuten) Arbeit
