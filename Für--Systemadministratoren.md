@@ -1,6 +1,6 @@
 
 
-## Plugin für die Nutzung einer Einrichtung konfigurieren:
+## Plugin für die Nutzung einer Einrichtung konfigurieren
 * In der Rollenverwaltung für Plugins muss mindestens einer Person die **Rolle Stundenzettelverwaltung** UND **in Kombination mit dieser Rolle die gewünschte Einrichtung zugeordnet** werden
 * Die genannte Person hat nun für diese Einrichtung Administrationsrechte im Plugin:
   * Pluginoptionen für diese Einrichtung konfigurieren
