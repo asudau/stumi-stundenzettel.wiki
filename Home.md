@@ -32,6 +32,7 @@ diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale
 * Aufruf des **aktuellen Stundenzettels** über **Tools → Stundenzettel**
 * Übersicht über alle eigenen bereits erstellten **Stundenzettel** (inkl. Monatssumme etc.)
 * Übersicht über **Grunddaten des eigenen Vertrags** (oder ggf. mehrerer Verträge bei dieser Einrichtung)
+* weitere Details zur Nutzung finden Hilfskräfte auf der Seite [Für wissenschaftliche und studentische Hilfskräfte](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr-Wissenschaftliche-und-Studentische-Hilfskr%C3%A4fte) 
 
 Stundenzettel ausfüllen:  
 * Bei Eintrag von **Beginn** und **Ende** (plus evtl. **Pause**) für einen bestimmten Tag wird die Tagessumme (**Dauer**) automatisch berechnet.
