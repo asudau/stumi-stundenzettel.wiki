@@ -5,7 +5,7 @@ drei Rollen vor:
 
 Administrations/Verwaltungsrolle:
 * diese kann einer Person **von einem Administrator erteilt** werden und gilt jeweils **nur**
-**für die Einrichtung, der diese Person zugeordnet ist**  
+**für die Einrichtung, der diese Person zugeordnet ist** (Details hier) 
 
 Studentische/Wissenschaftliche MitarbeiterInnen:
 * Für Einrichtungen kann zukünftig gewählt werden welchen Gruppe(n) die studentischen
