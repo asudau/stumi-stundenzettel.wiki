@@ -1,5 +1,7 @@
 # Hilfskraft-Stundenzettelverwaltung
 
+## Nutzerrollen
+
 Das Plugin zur Stundenzettelverwaltung von Studentischen MitarbeiterInnen sieht grundsätzlich
 drei Rollen vor:
 
