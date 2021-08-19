@@ -15,7 +15,7 @@ Studentische/Wissenschaftliche Hilfskräfte:
 * Personen mit Verwaltungsrolle können für diese Personen dann **Vertragsdaten**
 **eingeben, um die Stundenzettelerfassung** über StudIP für die jeweilige Person
 **freizuschalten**  
-* Details zur Nutzung finden Hilfskräfte unter 
+* Details zur Nutzung finden Hilfskräfte auf der Seite [Für wissenschaftliche und studentische Hilfskräfte](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr-Wissenschaftliche-und-Studentische-Hilfskr%C3%A4fte) 
 
 Verantwortliche MitarbeiterInnen
 * Stundenzettel werden üblicherweise von einer/einem verantwortlichen
