@@ -27,7 +27,7 @@ wurden, können die entsprechenden Vertragsgrunddaten und Stundenzettel einsehen
 im Rahmen des digitalen Abgabeprozesses eines Stundenzettels ihre Freigabe erteilen.
 
 
-## Für Wissenschaftliche/Studentische MitarbeiterInnen
+## Funktionsumfang Wissenschaftliche/Studentische MitarbeiterInnen
 Sobald Vertragsdaten für eine/n Wissenschaftliche/Studentische/n MitarbeiterIn hinterlegt wurden, hat
 diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale Stundenzettel.  
 
