@@ -35,10 +35,7 @@ diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale
 * Übersicht über alle eigenen bereits erstellten **Stundenzettel** (inkl. Monatssumme etc.)
 * Übersicht über **Grunddaten des eigenen Vertrags** (oder ggf. mehrerer Verträge bei dieser Einrichtung)
 * weitere Details zur Nutzung finden Hilfskräfte auf der Seite [Für wissenschaftliche und studentische Hilfskräfte](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr-Wissenschaftliche-und-Studentische-Hilfskr%C3%A4fte) 
-
-
-* Automatische Benachrichtigungen bei fehlenden Stundenzettel am Monatsanfang etc. können zukünftig ebenfalls vom System verschickt werden.
-* Vertragsdaten und -status einsehen
+* Einsicht in Vertragsdaten und -status
     * Studentische Mitarbeitende können die Grunddaten ihrer Verträge einsehen aber nicht bearbeiten
         * Start- und Endzeitpunkt
         * Monatsstunden
@@ -49,6 +46,9 @@ diese/r MitarbeiterIn Zugriff auf einen eigenen Verwaltungsbereich für digitale
 ![](https://user-images.githubusercontent.com/11834384/102198907-3e516a80-3ec3-11eb-9190-cb8ab9913042.png)
 
 ## Für VerwaltungsmitarbeiterInnen
+
+* Automatische Benachrichtigungen bei fehlenden Stundenzettel am Monatsanfang etc. können zukünftig ebenfalls vom System verschickt werden.  
+
 Sobald die benötigte Plugin Rolle erteilt wurde, können unter Tools → Hilfskraft-Stundenzettelverwaltung die Studentischen/Wissenschaftlichen MitarbeiterInnen der eigenen Einrichtung eingesehen werden (sofern die jeweilige Funktion/Gruppe passend konfiguriert wurde, s.o.).  
   
 Für jede/n Mitarbeiter/in müssen nun zunächst Grunddaten eines bestehenden Vertrages eingegeben
