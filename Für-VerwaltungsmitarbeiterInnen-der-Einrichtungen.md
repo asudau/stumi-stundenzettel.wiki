@@ -10,8 +10,9 @@ werden:
   
 Sollte ein Vertrag bereits länger bestehen und die **elektronische Erfassung erst zu einem späteren Zeitpunkt beginnen**, kann dies zusammen mit bereits genommenem Urlaub und dem aktuellen Stundenkonto ebenfalls hinterlegt werden, um eine korrekte Berechnung von Resturlaub und Stundenkonto sicherzustellen:  
 _Zeitpunkt für Beginn digitaler Erfassung definieren_  
+Sofern dieser Zeitpunkt zwischen dem 01.01. und 31.03. des aktuellen Jahres liegt, kann auch eventuell bestehender Resturlaub aus dem Vorjahr mit angegeben werden. Dieser wird dann mit vor dem 31.03. beantragtem Urlaub verrechnet.  
   
-Verträge mit manuell definiertem Beginn der digitalen Erfassung sind mit einem Info-Icon am Startzeitpunkt markiert. Hier kann der definierte Zeitpunkt der digitalen Erfassung eingesehe werden. Eine Anpassung dieser Daten ist auch später noch möglich, falls erforderlich.  
+Verträge mit manuell definiertem Beginn der digitalen Erfassung sind mit einem Info-Icon am Startzeitpunkt markiert. Hier kann der definierte Zeitpunkt der digitalen Erfassung eingesehen werden. Eine Anpassung dieser Daten ist bei Bedarf auch später noch möglich, falls erforderlich. Dies ist insbesonder Hilfreich, da bei einem Laufenden Aufzeichnungsbeginn für den nächsten Monat die Plus- oder Minusstunden des aktuellen (noch nicht digital erfassten) Monats ggf. noch nicht feststehen.  
   
 Übersicht über bestehende Verträge:
 ![](https://user-images.githubusercontent.com/11834384/102198966-532dfe00-3ec3-11eb-821c-0bcb6d969dd9.png)
