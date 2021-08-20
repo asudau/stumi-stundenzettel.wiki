@@ -14,8 +14,12 @@ _Zeitpunkt für Beginn digitaler Erfassung definieren_
 Sofern dieser Zeitpunkt zwischen dem 01.01. und 31.03. des aktuellen Jahres liegt, kann auch eventuell bestehender Resturlaub aus dem Vorjahr mit angegeben werden. Dieser wird dann mit vor dem 31.03. beantragtem Urlaub verrechnet.  
   
 Verträge mit manuell definiertem Beginn der digitalen Erfassung sind mit einem Info-Icon am Startzeitpunkt markiert. Hier kann der definierte Zeitpunkt der digitalen Erfassung eingesehen werden. Eine Anpassung dieser Daten ist bei Bedarf auch später noch möglich, falls erforderlich. Dies ist insbesonder Hilfreich, da bei einem Laufenden Aufzeichnungsbeginn für den nächsten Monat die Plus- oder Minusstunden des aktuellen (noch nicht digital erfassten) Monats ggf. noch nicht feststehen.  
+
+Weitere Verträge und Vertragsänderungen:
+* Studentische MitarbeiterInnen können grundsätzlich **mehrere Verträge** haben, z.B. Folgeverträge, aber auch weitere Verträge bei anderen Einrichtungen. Mehrere parallele Verträge im selben Zeitraum in derselben Einrichtung sind allerdings derzeit noch nicht möglich.
+* **Änderungen an bestehenden Verträgen** können von Personen mit Verwaltungsrechten jederzeit vorgenommen werden. Urlaubsanspruch und Stundenkonto werden bei Änderungen der Laufzeit oder der Monatsstunden jederzeit dynamisch angepasst/neuberechnet. In der Praxis werden solche Änderungen aber voraussichtlich über Änderungs-/Neuverträge abgebildet und bei bestehenden Verträgen dann die Laufzeit verkürzt. 
   
-Übersicht über bestehende Verträge:
+## Übersicht über bestehende Verträge
 ![](https://user-images.githubusercontent.com/11834384/102198966-532dfe00-3ec3-11eb-821c-0bcb6d969dd9.png)
 
 Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Überprüfung):
@@ -28,12 +32,8 @@ Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Ü
     * Gesamtanspruch im jeweiligen Jahr (errechnet aus Vertragsgrunddaten)
 * Resturlaub
   
-Weitere Verträge und Vertragsänderungen:
-* (**Ausblick**) Studentische MitarbeiterInnen können grundsätzlich **mehrere Verträge** haben, z.B. Folgeverträge, aber auch weitere Verträge bei anderen Einrichtungen. Dies ist im Datenmodell bereits vorgesehen aber in der Oberfläche derzeit noch nicht enthalten und noch nicht an allen Stellen berücksichtigt (z.B. Berechnugn des Urlaubsanspruches).
-* **Änderungen an bestehenden Verträgen** können von Personen mit Verwaltungsrechten jederzeit vorgenommen werden. Urlaubsanspruch und Stundenkonto werden bei Änderungen der Laufzeit oder der Monatsstunden jederzeit dynamisch angepasst/neuberechnet. In der Praxiswerden solche Änderungen aber voraussichtlich über Änderungs-/Neuverträge abgebildet und bei bestehenden Verträgen dann die Laufzeit verkürzt.  
-  
-Stundenzettel einsehen:
-* Aus Verwaltungssicht können die Stundenzettel der Studentischen MitarbeiterInnen ebenfalls eingesehen werden, sobald diese vom den MiatarbeiterInnen jeweils explizit digital eingereicht wurden
+## Stundenzettel einsehen
+* Aus Verwaltungssicht können die eingereichten Stundenzettel der Hilfskräfte der eigenen Einrichtung eingesehen werden, sobald diese vom den MiatarbeiterInnen jeweils explizit digital eingereicht wurden
 * Änderungen können dort aber derzeit durch VerwaltungsmitarbeiterInnen nicht vorgenommen werden. Im Rahmen des zukünftigen Prozesses der digitalen Einreichung/Freigabe können hier bei Bedarf noch Anpassungen vorgenommen werden bzw. Prozesse definiert werden, unter welchen Bedingungen eine Änderung durch VerwaltungsmitarbeiterInnen erlaubt ist und in welcher Form diese eventuell dokumentiert werden müssen etc.
 
 In Vertragsübersicht auf einen Namen klicken -> Übersicht über Stundenzettel eines Vertrags:
@@ -44,8 +44,8 @@ Status-Icons:
     * Stundenzettel wurde digital eingereicht
     * Stundenzettel wurde vom/von der verantwortlichen MitarbeiterIn geprüft und freigegeben
     * Stundenzettel ist in Papierform im Sekretariat eingetroffen
-    * Stundenzettel wurde ans Personaldezernet weitergereicht/Vorgang abgeschlossen
-* die Farben signalisieren, ob ein Schritt erfolgt ist (grün) und bereits Fristen überschritten wurden (rot)
+    * Vorgang abgeschlossen -> (Zukünftig) Stundenzettel wurde ans Personaldezernet weitergereicht
+* die Farben signalisieren, ob ein Schritt erfolgt ist (grün) oder bereits Fristen überschritten wurden (rot)
 
 
 Übersicht über Stundenzettel nach Monat:
