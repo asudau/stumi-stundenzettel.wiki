@@ -18,8 +18,8 @@ Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln techn
 ## Automatische Ausfüllhilfen
 * Die **Arbeitszeit eines Tages** (Summe) wird automatisch aus Beginn, Ende und Pause berechnet
 * Die **Summe der Arbeitszeit eines Monats** wird jeweisl beim Speichern eines Stundenzettels automatisch berechnet
-* **Feiertage** werden automatisch als solche eingetragen und (falls kein Wochenende) die jeweiligen anteiligen **Arbeitszeiten** abhängig von der Monatsstundenzahl berechnet
-* wird unter Kommentar '**Krank**' gewählt, wird die jeweilige anteilig **zu verrechnende Arbeitszeit** abhängig von der Monatsstundenzahl berechnet
+* **Feiertage** werden automatisch als solche eingetragen und (falls kein Wochenende) die jeweiligen anteiligen **Arbeitszeiten** abhängig von der Monatsstundenzahl berechnet (Stunden pro Monat / 4,348 / 5 (Arbeitstage pro Woche))
+* wird unter Kommentar '**Krank**' gewählt, wird die jeweilige anteilig **zu verrechnende Arbeitszeit** abhängig von der Monatsstundenzahl berechnet (Stunden pro Monat / 4,348 / 5 (Arbeitstage pro Woche))
 
 
 ## Urlaub
