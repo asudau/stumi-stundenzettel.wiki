@@ -18,15 +18,15 @@ Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln techn
 ## Automatische Ausfüllhilfen
 * Die **Arbeitszeit eines Tages** (Summe) wird automatisch aus Beginn, Ende und Pause berechnet
 * Die **Summe der Arbeitszeit eines Monats** wird jeweisl beim Speichern eines Stundenzettels automatisch berechnet
-* **Feiertage** werden automatisch als solche eingetragen und (falls kein Wochenende) die jeweiligen anteiligen **Arbeitszeiten** abhängig von der Monatsstundenzahl berechnet _(Stunden pro Monat / 4,348 / 5 (Arbeitstage pro Woche))_
-* wird unter Kommentar '**Krank**' gewählt, wird die jeweilige anteilig **zu verrechnende Arbeitszeit** abhängig von der Monatsstundenzahl berechnet _(Stunden pro Monat / 4,348 / 5 (Arbeitstage pro Woche))_
+* **Feiertage** werden automatisch als solche eingetragen und (falls kein Wochenende) die jeweiligen anteiligen **Arbeitszeiten** abhängig von der Monatsstundenzahl berechnet _(Stunden pro Monat / 4,348 / 5 (Arbeitstage pro Woche) siehe hierzu Hinweis am Ende der Seite)_
+* wird unter Kommentar '**Krank**' gewählt, wird die jeweilige anteilig **zu verrechnende Arbeitszeit** abhängig von der Monatsstundenzahl berechnet _(Stunden pro Monat / 4,348 / 5 (Arbeitstage pro Woche) siehe hierzu Hinweis am Ende der Seite)_
 
 
 ## Urlaub
-* der Urlaubsanspruch für ein Jahr wird automatisch wie folgt berechnet:
+* der Urlaubsanspruch für ein Jahr wird automatisch wie folgt berechnet (siehe hierzu auch Hinweis am Ende der Seite):
 ![Bildschirmfoto vom 2021-08-20 11:11:33](https://user-images.githubusercontent.com/11834384/130210347-518731a8-c706-4cd6-99c1-c28d6cad3892.png)
 
 
 
 
-**Hinweis**: es wird derzeit immer so gerechnet, als würde die Hlifskraft an allen Tagen der Woche arbeiten. Urlaub wird dehalb auch immer in Stunden und nie in Tagen berechnet
+**Hinweis**: es wird derzeit immer so gerechnet, als würde die Hilfskraft an allen Tagen der Woche arbeiten. Urlaub wird deshalb auch immer in Stunden und nie in Tagen berechnet
