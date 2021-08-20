@@ -52,4 +52,6 @@ Status-Icons:
 
 Derzeit müssen zwei Dinge konfiguriert werden, um das Plugin für eine Einrichtung zu nutzen:
 * Statusgruppen der Einrichtung aus welchen die Hilfkräfte dann automatisch ins Plugin übernommen werden:
+![Bildschirmfoto vom 2021-08-20 11:35:25](https://user-images.githubusercontent.com/11834384/130213400-d64c7d12-1760-4b99-8cfe-16a99d52068b.png)
+
 * emailadresse der verwaltung:
