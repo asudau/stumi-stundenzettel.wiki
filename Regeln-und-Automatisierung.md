@@ -20,3 +20,10 @@ Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln techn
 * Die **Summe der Arbeitszeit eines Monats** wird jeweisl beim Speichern eines Stundenzettels automatisch berechnet
 * **Feiertage** werden automatisch als solche eingetragen und (falls kein Wochenende) die jeweiligen anteiligen **Arbeitszeiten** abhängig von der Monatsstundenzahl berechnet
 * wird unter Kommentar '**Krank**' gewählt, wird die jeweilige anteilig **zu verrechnende Arbeitszeit** abhängig von der Monatsstundenzahl berechnet
+
+
+## Urlaub
+* der Urlaubsanspruch für ein Jahr wird automatisch berechnet:
+![Bildschirmfoto vom 2021-08-20 11:11:33](https://user-images.githubusercontent.com/11834384/130210347-518731a8-c706-4cd6-99c1-c28d6cad3892.png)
+
+  * 
