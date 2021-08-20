@@ -52,8 +52,8 @@ Status-Icons:
 ![Bildschirmfoto vom 2021-08-20 11:41:03](https://user-images.githubusercontent.com/11834384/130214119-6aa76c6d-5ed1-49e6-b30e-885dcc951fc2.png)
 
 Derzeit müssen zwei Dinge konfiguriert werden, um das Plugin für eine Einrichtung zu nutzen:
-* Auswahl der Statusgruppe(n) der Einrichtung, welchen Hilfskräfte zugeordnet sind. Die zugeordneten Personen erscheinen dann automatisch in Vertrags-Verwaltungsübersicht im Stundenzettelplugin.
-* Emailadresse der verantwortlichen Stelle innerhalb der Einrichtung (z.B. Sekretariat). Diese wird beispielsweise als Absender von automatischen Erinnerungsmails angegeben.
+* **Auswahl der Statusgruppe(n)** der Einrichtung, welchen Hilfskräfte zugeordnet sind. Die zugeordneten Personen erscheinen dann automatisch in Vertrags-Verwaltungsübersicht im Stundenzettelplugin.
+* **Emailadresse der verantwortlichen Stelle** innerhalb der Einrichtung (z.B. Sekretariat). Diese wird beispielsweise als Absender von automatischen Erinnerungsmails angegeben.
 
 ![Bildschirmfoto vom 2021-08-20 11:39:43](https://user-images.githubusercontent.com/11834384/130213978-78591a03-554a-4786-ac64-72401e31701e.png)
 
