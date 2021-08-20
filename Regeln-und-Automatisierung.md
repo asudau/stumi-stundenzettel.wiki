@@ -23,7 +23,7 @@ Beim Ausfüllen der Stundenzettel wird das Einhahlten der folgenden Regeln techn
 
 
 ## Urlaub
-* der Urlaubsanspruch für ein Jahr wird automatisch berechnet:
+* der Urlaubsanspruch für ein Jahr wird automatisch wie folgt berechnet:
 ![Bildschirmfoto vom 2021-08-20 11:11:33](https://user-images.githubusercontent.com/11834384/130210347-518731a8-c706-4cd6-99c1-c28d6cad3892.png)
 
   * 
