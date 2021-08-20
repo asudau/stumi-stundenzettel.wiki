@@ -7,6 +7,7 @@ werden:
 * Vertragsende
 * Stundenumfang
 * (opt.) Verantwortliche/r MitarbeiterIn  
+  
 Sollte ein Vertrag bereits länger bestehen und die **elektronische Erfassung erst zu einem späteren Zeitpunkt beginnen**, kann dies zusammen mit bereits genommenem Urlaub und dem aktuellen Stundenkonto ebenfalls hinterlegt werden, um eine korrekte Berechnung von Resturlaub und Stundenkonto sicherzustellen:  
 _Zeitpunkt für Beginn digitaler Erfassung definieren_  
   
