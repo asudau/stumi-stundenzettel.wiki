@@ -20,7 +20,7 @@ Weitere Verträge und Vertragsänderungen:
 * **Änderungen an bestehenden Verträgen** können von Personen mit Verwaltungsrechten jederzeit vorgenommen werden. Urlaubsanspruch und Stundenkonto werden bei Änderungen der Laufzeit oder der Monatsstunden jederzeit dynamisch angepasst/neuberechnet. In der Praxis werden solche Änderungen aber voraussichtlich über Änderungs-/Neuverträge abgebildet und bei bestehenden Verträgen dann die Laufzeit verkürzt. 
   
 ## Übersicht über bestehende Verträge
-![Bildschirmfoto vom 2021-08-23 12:09:13](https://user-images.githubusercontent.com/11834384/130430138-8f7f4df2-ce80-4282-a18a-12d0303bb430.png)
+![Bildschirmfoto vom 2021-08-24 15:44:23](https://user-images.githubusercontent.com/11834384/130627710-95ae6d75-a3df-4ab8-998a-b5a67c32f4d2.png)
 
 Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Überprüfung):
 
