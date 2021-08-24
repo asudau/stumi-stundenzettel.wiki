@@ -25,6 +25,7 @@ MitarbeiterIn/Vorgesetzten überprüft und die Korrektheit bestätigt.
 * Personen die im Rahmen eines Vertrages als verantwortliche/r MitarbeiterIn angegeben
 wurden, können die entsprechenden Vertragsgrunddaten und Stundenzettel einsehen und
 im Rahmen des digitalen Abgabeprozesses eines Stundenzettels ihre Freigabe erteilen.
+* Nutzungsinhinweise finden Sie auf der Seite [Für Vorgesetzte bzw. verantwortliche MitarbeiterInnen](Für Vorgesetzte bzw. verantwortliche MitarbeiterInnen)
 
 
 ## Funktionsumfang für wissenschaftliche/studentische MitarbeiterInnen
