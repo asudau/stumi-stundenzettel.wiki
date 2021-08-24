@@ -37,7 +37,7 @@ Automatisch generierte Daten in der Übersicht (zur Information aber auch zur Ü
 * Änderungen können dort aber derzeit durch VerwaltungsmitarbeiterInnen nicht vorgenommen werden. Im Rahmen des zukünftigen Prozesses der digitalen Einreichung/Freigabe können hier bei Bedarf noch Anpassungen vorgenommen werden bzw. Prozesse definiert werden, unter welchen Bedingungen eine Änderung durch VerwaltungsmitarbeiterInnen erlaubt ist und in welcher Form diese eventuell dokumentiert werden müssen etc.
 
 In Vertragsübersicht auf einen Namen klicken -> Übersicht über Stundenzettel eines Vertrags:
-![](https://user-images.githubusercontent.com/11834384/105985363-a5a23300-609b-11eb-9308-42a5f4de896a.png)
+![Bildschirmfoto vom 2021-08-24 15:41:55](https://user-images.githubusercontent.com/11834384/130627275-e2e7387c-9772-44a5-ab88-aae95a210873.png)
 
 Status-Icons:
 * Für jeden Stundenzettel geben die Statusicons folgendes an:
