@@ -11,3 +11,6 @@ Sobald eine Ihnen zugeordnete **Hilfskraft einen Stundenzettel digital einreicht
 .
 ![Bildschirmfoto vom 2021-08-24 15:59:08](https://user-images.githubusercontent.com/11834384/130630208-361362d0-2c3f-489c-aff0-3ce1eb1dc7bb.png)
 
+Prüfen Sie die Angaben und bestätigen Sie diese durch einen Klick auf 'Angaben bestätigen' am Ende der Seite.  
+  
+Die zuständigen MitarbeiterInnen der Verwaltung können nun sehen, dass der Stundenzettel eingereicht und durch Sie verifiziert ist.
