@@ -7,7 +7,7 @@ werden:
 * Vertragsbeginn
 * Vertragsende
 * Stundenumfang
-* Verantwortliche/r Mitarbeiter/in bzw. Vorgesetzte/r  (Erklärung: hier handelt es sich um die Person die in der Papierversion die zweite Unterschrift leisten würde)  
+* Verantwortliche/r Mitarbeiter/in bzw. Vorgesetzte/r  _(Erklärung: hier handelt es sich um die Person die in der Papierversion die zweite Unterschrift leisten würde)  _
   
 Sollte ein Vertrag bereits länger bestehen und die **elektronische Erfassung erst zu einem späteren Zeitpunkt beginnen**, kann dies zusammen mit bereits genommenem Urlaub und dem aktuellen Stundenkonto ebenfalls hinterlegt werden, um eine korrekte Berechnung von Resturlaub und Stundenkonto sicherzustellen:  
 _Zeitpunkt für Beginn digitaler Erfassung definieren_  
