@@ -1,4 +1,4 @@
-Sobald die benötigte Plugin Rolle erteilt wurde, können unter Tools → Hilfskraft-Stundenzettelverwaltung die Studentischen/Wissenschaftlichen MitarbeiterInnen der eigenen Einrichtung eingesehen werden (sofern die jeweilige Funktion/Gruppe passend konfiguriert wurde, siehe hierzu [Hinweise zur Konfiguration](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr-VerwaltungsmitarbeiterInnen-der-Einrichtungen#hinweise-zur-konfiguration))  
+Sobald die benötigte Plugin Rolle erteilt wurde, können unter Arbeitsplatz → Stundenzettel die Studentischen/Wissenschaftlichen MitarbeiterInnen der eigenen Einrichtung eingesehen werden (sofern die jeweilige Funktion/Gruppe passend konfiguriert wurde, siehe hierzu [Hinweise zur Konfiguration](https://github.com/asudau/stumi-stundenzettel/wiki/F%C3%BCr-VerwaltungsmitarbeiterInnen-der-Einrichtungen#hinweise-zur-konfiguration))  
   
 ## Vertrag anlegen
 Für jede/n Mitarbeiter/in müssen nun zunächst Grunddaten eines bestehenden Vertrages eingegeben
